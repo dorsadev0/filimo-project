@@ -1,13 +1,53 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>filimo</title>
     <link rel="stylesheet" href="./src/output.css">
 </head>
-<body>
-    dorsa
-    
+
+<body class="bg-gray-950 ">
+    <header id="navbar"
+        class="fixed top-0 right-0 w-full z-50 flex items-center justify-between px-4 sm:px-8 lg-px-16 h-16 sm:h-20 text-white">
+        <h1 class="text-xl sm:text-2xl font-bold text-orange-500 ">
+            فیلیمو
+        </h1>
+        <!-- menu -->
+        <nav class="hidden md:flex items-center gap-5 lg:gap-8 text-sm lg:text-base ">
+            <a href="#" class="hover:text-orange-400 transition">فیلم</a>
+            <a href="#" class="hover:text-orange-400 transition">سریال</a>
+            <a href="#" class="hover:text-orange-400 transition">ایرانی</a>
+            <a href="#" class="hover:text-orange-400 transition">خارجی</a>
+            <a href="#" class="hover:text-orange-400 transition">مجموعه ها</a>
+            <a href="#" class="hover:text-orange-400 transition">فیلیمو مدرسه</a>
+            <a href="#" class="hover:text-orange-400 transition">کودک </a>
+            <a href="#" class="hover:text-orange-400 transition">جستجو</a>
+        </nav>
+        <div class="flex items-center gap-2 sm:gap-4">
+            <button class="hidden sm:block text-sm hover:text-orange-400 bg-gray-700 w-20 h-8 rounded-xl">
+                ورود
+            </button>
+        </div>
+    </header>
+    <section class="relative w-full h-87.5 sm:h-105 md:h-120 lg:h-137.5 overflow-hidden">
+        <img src="./image/1.png" alt="image" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-black/40 "></div>
+        <div
+            class="absolute inset-0 flex flex-col justify-center items-start px-5 sm:px-10 md:px-16 lg:px-24 text-white ">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 ">
+                استخر
+            </h1>
+            <p class="text-sm sm:text-base md:text-lg lg:text-xl mb-5">
+                اتفاقی فراتر از انتظار
+            </p>
+            <button
+                class="bg-white text-gray-800 text-sm sm:text-base px-5 sm:px-7 py-205 sm:py-3 rounded-lg hover:bg-gray-200  transition">
+                تماشای رایگان
+            </button>
+        </div>
+    </section>
 </body>
+
 </html>
